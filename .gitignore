@@ -116,3 +116,18 @@ out
 .DS_Store
 
 ./dist/*
+dist/index.html
+dist/index.old.html
+dist/assets/fonts/vivoSans-Regular.ttf
+dist/assets/images/bg-img-2.jpeg
+dist/assets/images/bg-img.jpeg
+dist/assets/images/bg-img.png
+dist/assets/images/gitee.png
+dist/assets/images/github.png
+dist/assets/plugins/reset.css
+dist/assets/plugins/utils.js
+dist/css/index.css
+dist/css/index.old.css
+dist/js/index.js
+dist.tar.gz
+package-lock.json
